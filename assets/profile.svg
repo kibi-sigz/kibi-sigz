@@ -23,12 +23,10 @@
     </clipPath>
   </defs>
 
-  <!-- Outer background removed: transparent canvas -->
-
   <!-- HERO CARD -->
   <rect x="24" y="24" width="952" height="250" rx="16" class="card"/>
 
-  <!-- Avatar (local file in assets/) -->
+  <!-- Avatar (same assets/ folder) -->
   <image href="avatar.png" xlink:href="avatar.png" x="36" y="36" width="128" height="128" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
   <circle cx="100" cy="100" r="64" fill="none" stroke="#232B3A" stroke-width="2"/>
 
@@ -84,28 +82,23 @@
   <text x="48" y="444" class="sans ink" font-size="20" font-weight="700">What I’ve done</text>
   <line x1="48" y1="458" x2="952" y2="458" class="line"/>
 
-  <!-- Timeline item 1 -->
   <text x="48" y="494" class="mono blue" font-size="13" font-weight="600">TUKUTECH · TZ &amp; ZM</text>
   <text x="230" y="494" class="sans ink" font-size="15" font-weight="700">UAS Integration &amp; Field Operations Engineer</text>
   <text x="230" y="516" class="sans muted" font-size="13">Assembled &amp; integrated fixed-wing survey UAS, avionics, telemetry, Raspberry Pi loggers with fluxgate magnetometer.</text>
   <text x="230" y="534" class="sans muted" font-size="13">Parameter tuning, mission planning, autonomous test missions in Bagamoyo; geophysical surveys in Tanzania &amp; Zambia (Zanifi).</text>
 
-  <!-- Timeline item 2 -->
   <text x="48" y="578" class="mono blue" font-size="13" font-weight="600">FINLAND</text>
   <text x="230" y="578" class="sans ink" font-size="15" font-weight="700">UAS/Autonomous Mission Planning Training</text>
   <text x="230" y="600" class="sans muted" font-size="13">Trained on UAS/autonomous system mission planning and pre-processing software for large-scale aerial survey pipelines.</text>
 
-  <!-- Timeline item 3 -->
   <text x="48" y="644" class="mono blue" font-size="13" font-weight="600">FIELD LAB</text>
   <text x="230" y="644" class="sans ink" font-size="15" font-weight="700">Maintenance, Battery &amp; Power</text>
   <text x="230" y="666" class="sans muted" font-size="13">Maintained UAS systems, battery management/monitoring, diagnosed power/avionics issues in field conditions.</text>
 
-  <!-- Timeline item 4 -->
   <text x="48" y="710" class="mono blue" font-size="13" font-weight="600">GNSS / RF</text>
   <text x="230" y="710" class="sans ink" font-size="15" font-weight="700">Raspberry Pi + ZED-F9P + RTL-SDR Platform</text>
   <text x="230" y="732" class="sans muted" font-size="13">NMEA parsing, fix validation, HDOP/satellite monitoring, timestamped CSV logging, RF spectrum scanning.</text>
 
-  <!-- Timeline item 5 -->
   <text x="48" y="776" class="mono blue" font-size="13" font-weight="600">EMBEDDED / IMU</text>
   <text x="230" y="776" class="sans ink" font-size="15" font-weight="700">Raw I2C Drivers &amp; Sensor Fusion</text>
   <text x="230" y="798" class="sans muted" font-size="13">MPU6050 &amp; HW-579 (ITG3200, ADXL345, HMC5883L); complementary filters, DMP, EKF, Jacobians, cascaded PID loops.</text>
