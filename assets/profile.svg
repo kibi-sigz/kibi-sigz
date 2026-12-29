@@ -1,128 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1280" viewBox="0 0 1000 1280" fill="none">
-  <defs>
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap');
-      .sans { font-family: 'Inter Tight', system-ui, -apple-system, sans-serif; }
-      .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
-      .card { fill: #121722; stroke: #232B3A; stroke-width: 1.5; }
-      .card2 { fill: #161C29; stroke: #232B3A; stroke-width: 1.5; }
-      .ink { fill: #E8ECF2; }
-      .muted { fill: #8B95A7; }
-      .accent { fill: #E0461F; }
-      .blue { fill: #2459C9; }
-      .ok { fill: #2FA36B; }
-      .pill-ok { fill: #0E2A1A; stroke: #1E5A3A; stroke-width: 1.2; }
-      .pill-orange { fill: #2A1611; stroke: #5A2A1E; stroke-width: 1.2; }
-      .pill-blue { fill: #101F3A; stroke: #23407A; stroke-width: 1.2; }
-      .pill-dark { fill: #161C29; stroke: #232B3A; stroke-width: 1.2; }
-      .dot { fill: #2459C9; }
-      .line { stroke: #232B3A; stroke-width: 2; }
-    </style>
-    <clipPath id="avatarClip">
-      <circle cx="100" cy="100" r="64"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1400" viewBox="0 0 1000 1400">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap');
+    text { font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif; font-size: 14.5px; fill: #4A5B6E; }
+    .h { font-family: 'Sora', 'Segoe UI', system-ui, sans-serif; font-weight: 700; fill: #0E2439; }
+    .b { font-weight: 600; fill: #0E2439; }
+    .w { fill: #FFFFFF; }
+    .s { fill: #B7CBE0; }
+    .o { fill: #C2480A; font-weight: 600; }
+  </style>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1D33"/><stop offset="1" stop-color="#1B4C7E"/>
+  </linearGradient>
+  <clipPath id="av"><circle cx="112" cy="112" r="62"/></clipPath>
+</defs>
 
-  <!-- HERO CARD -->
-  <rect x="24" y="24" width="952" height="250" rx="16" class="card"/>
 
-  <!-- Avatar (same assets/ folder) -->
-  <image href="avatar.png" xlink:href="avatar.png" x="36" y="36" width="128" height="128" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
-  <circle cx="100" cy="100" r="64" fill="none" stroke="#232B3A" stroke-width="2"/>
+<rect width="1000" height="1400" rx="24" fill="#EAF0F5"/>
+<rect x="24" y="24" width="952" height="310" rx="20" fill="url(#sky)"/>
+<path d="M805 56H930a12 12 0 0 1 0 24H815a12 12 0 0 0 0 24H930a12 12 0 0 1 0 24H815a12 12 0 0 0 0 24H915" fill="none" stroke="#7FB2E5" stroke-width="2" stroke-dasharray="7 6"/><circle cx="805" cy="56" r="6" fill="#7FB2E5"/><path d="M935 152l-22-10 5 10-5 10z" fill="#FF7A33"/>
+<circle cx="112" cy="112" r="66" fill="#FF7A33"/>
+<circle cx="112" cy="112" r="62" fill="#1B4C7E"/>
+<image href="avatar.png" xlink:href="avatar.png" x="50" y="50" width="124" height="124" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-  <!-- Name & Title -->
-  <text x="184" y="78" class="sans ink" font-size="34" font-weight="700" letter-spacing="-1">Ndomele Buhilya</text>
-  <text x="184" y="106" class="sans muted" font-size="16">Aerial Robotics · RF/SDR · Embedded Systems · GNSS/RTK/PPK · Space Systems</text>
 
-  <!-- Hero Summary -->
-  <text x="184" y="140" class="sans ink" font-size="14.5" font-weight="600">Field-tested UAS systems, RF/SDR, embedded systems, GNSS/RTK/PPK, and space systems.</text>
-  <text x="184" y="164" class="sans muted" font-size="13.5">Field-proven unmanned aviation, RF/SDR, embedded electronics, and space systems.</text>
-  <text x="184" y="184" class="sans muted" font-size="13.5">Background in Computer Engineering &amp; IT with GIS. Studying Rocket Complexes &amp;</text>
-  <text x="184" y="204" class="sans muted" font-size="13.5">Cosmonautics in Russia — nanosatellites &amp; small spacecraft.</text>
-
-  <!-- Hero Badges -->
-  <rect x="36" y="224" width="112" height="26" rx="13" class="pill-ok"/>
-  <text x="92" y="241" text-anchor="middle" class="mono ok" font-size="10.5">Field-tested UAS</text>
-
-  <rect x="158" y="224" width="84" height="26" rx="13" class="pill-orange"/>
-  <text x="200" y="241" text-anchor="middle" class="mono accent" font-size="10.5">RF / SDR</text>
-
-  <rect x="252" y="224" width="130" height="26" rx="13" class="pill-blue"/>
-  <text x="317" y="241" text-anchor="middle" class="mono" fill="#A8C8FF" font-size="10.5">GNSS / RTK / PPK</text>
-
-  <rect x="392" y="224" width="122" height="26" rx="13" class="pill-dark"/>
-  <text x="453" y="241" text-anchor="middle" class="mono muted" font-size="10.5">Embedded Systems</text>
-
-  <rect x="524" y="224" width="104" height="26" rx="13" class="pill-dark"/>
-  <text x="576" y="241" text-anchor="middle" class="mono muted" font-size="10.5">Space Systems</text>
-
-  <!-- METRICS ROW -->
-  <rect x="24" y="294" width="226" height="92" rx="14" class="card"/>
-  <text x="44" y="336" class="mono ink" font-size="26" font-weight="600">1000+</text>
-  <text x="44" y="362" class="sans muted" font-size="12.5">hours autonomous UAS</text>
-  <text x="44" y="376" class="sans muted" font-size="12.5">field missions</text>
-
-  <rect x="266" y="294" width="226" height="92" rx="14" class="card"/>
-  <text x="286" y="336" class="mono ink" font-size="26" font-weight="600">3</text>
-  <text x="286" y="362" class="sans muted" font-size="12.5">countries: TZ, ZM, FI</text>
-  <text x="286" y="376" class="sans muted" font-size="12.5">training</text>
-
-  <rect x="508" y="294" width="226" height="92" rx="14" class="card"/>
-  <text x="528" y="334" class="mono ink" font-size="22" font-weight="600">CubeOrange</text>
-  <text x="528" y="362" class="sans muted" font-size="12.5">Pixhawk &amp; CUAV P8</text>
-  <text x="528" y="376" class="sans muted" font-size="12.5">integration</text>
-
-  <rect x="750" y="294" width="226" height="92" rx="14" class="card"/>
-  <text x="770" y="334" class="mono ink" font-size="22" font-weight="600">AeroBot 2027</text>
-  <text x="770" y="362" class="sans muted" font-size="12.5">UAV competition</text>
-  <text x="770" y="376" class="sans muted" font-size="12.5">participant</text>
-
-  <!-- SECTION 1: WHAT I'VE DONE -->
-  <rect x="24" y="406" width="952" height="430" rx="16" class="card"/>
-  <text x="48" y="444" class="sans ink" font-size="20" font-weight="700">What I’ve done</text>
-  <line x1="48" y1="458" x2="952" y2="458" class="line"/>
-
-  <text x="48" y="494" class="mono blue" font-size="13" font-weight="600">TUKUTECH · TZ &amp; ZM</text>
-  <text x="230" y="494" class="sans ink" font-size="15" font-weight="700">UAS Integration &amp; Field Operations Engineer</text>
-  <text x="230" y="516" class="sans muted" font-size="13">Assembled &amp; integrated fixed-wing survey UAS, avionics, telemetry, Raspberry Pi loggers with fluxgate magnetometer.</text>
-  <text x="230" y="534" class="sans muted" font-size="13">Parameter tuning, mission planning, autonomous test missions in Bagamoyo; geophysical surveys in Tanzania &amp; Zambia (Zanifi).</text>
-
-  <text x="48" y="578" class="mono blue" font-size="13" font-weight="600">FINLAND</text>
-  <text x="230" y="578" class="sans ink" font-size="15" font-weight="700">UAS/Autonomous Mission Planning Training</text>
-  <text x="230" y="600" class="sans muted" font-size="13">Trained on UAS/autonomous system mission planning and pre-processing software for large-scale aerial survey pipelines.</text>
-
-  <text x="48" y="644" class="mono blue" font-size="13" font-weight="600">FIELD LAB</text>
-  <text x="230" y="644" class="sans ink" font-size="15" font-weight="700">Maintenance, Battery &amp; Power</text>
-  <text x="230" y="666" class="sans muted" font-size="13">Maintained UAS systems, battery management/monitoring, diagnosed power/avionics issues in field conditions.</text>
-
-  <text x="48" y="710" class="mono blue" font-size="13" font-weight="600">GNSS / RF</text>
-  <text x="230" y="710" class="sans ink" font-size="15" font-weight="700">Raspberry Pi + ZED-F9P + RTL-SDR Platform</text>
-  <text x="230" y="732" class="sans muted" font-size="13">NMEA parsing, fix validation, HDOP/satellite monitoring, timestamped CSV logging, RF spectrum scanning.</text>
-
-  <text x="48" y="776" class="mono blue" font-size="13" font-weight="600">EMBEDDED / IMU</text>
-  <text x="230" y="776" class="sans ink" font-size="15" font-weight="700">Raw I2C Drivers &amp; Sensor Fusion</text>
-  <text x="230" y="798" class="sans muted" font-size="13">MPU6050 &amp; HW-579 (ITG3200, ADXL345, HMC5883L); complementary filters, DMP, EKF, Jacobians, cascaded PID loops.</text>
-
-  <!-- SECTION 2: WHAT I'M DOING NOW -->
-  <rect x="24" y="852" width="952" height="190" rx="16" class="card"/>
-  <text x="48" y="888" class="sans ink" font-size="20" font-weight="700">What I’m doing now</text>
-  <line x1="48" y1="902" x2="952" y2="902" class="line"/>
-
-  <circle cx="58" cy="932" r="4" class="dot"/>
-  <text x="74" y="937" class="sans muted" font-size="14">Studying <tspan class="ink" font-weight="600">Rocket Complexes &amp; Cosmonautics → nanosatellites &amp; small spacecraft</tspan> in Russia.</text>
-
-  <circle cx="58" cy="966" r="4" class="dot"/>
-  <text x="74" y="971" class="sans muted" font-size="14">Building embedded/RF/GNSS prototypes; studying GNC, sensor fusion, and ground-segment architecture.</text>
-
-  <circle cx="58" cy="1000" r="4" class="dot"/>
-  <text x="74" y="1005" class="sans muted" font-size="14">Preparing for autonomous UAS payloads, GNSS/RTK services, and <tspan class="ink" font-weight="600">nanosatellite space/ground systems for Africa</tspan>.</text>
-
-  <!-- SECTION 3: FOCUS AREAS -->
-  <rect x="24" y="1058" width="952" height="110" rx="16" class="card"/>
-  <text x="48" y="1094" class="sans ink" font-size="18" font-weight="700">Focus areas</text>
-  <text x="48" y="1126" class="mono muted" font-size="13">RF / SDR  ·  Embedded systems  ·  GNSS / RTK / PPK  ·  GNC / state estimation  ·  UAS field operations  ·  Nanosatellite ground segments  ·  GIS</text>
-
-  <!-- FOOTER / LINKS -->
-  <rect x="24" y="1184" width="952" height="72" rx="16" class="card2"/>
-  <text x="48" y="1226" class="mono blue" font-size="13.5" font-weight="600">Portfolio: https://kibi-sigz.github.io   ·   GitHub: https://github.com/kibi-sigz   ·   Email: ndomelebuhilya10@gmail.com</text>
+<text x="204" y="100" class="h" style="font-size:40px;fill:#fff">Ndomele Buhilya</text>
+<text x="204" y="134" class="s" style="font-size:16px">Aerial Robotics · RF/SDR · Embedded Systems · GNSS/RTK/PPK · Space Systems</text>
+<text x="50" y="205" style="fill:#fff;font-weight:600;font-size:17px">Field-tested UAS systems, RF/SDR, embedded systems, GNSS/RTK/PPK, and space systems.</text>
+<text x="50" y="233" class="s" style="font-size:15px">Field-proven unmanned aviation, RF/SDR, embedded electronics, and space systems.</text>
+<text x="50" y="255" class="s" style="font-size:15px">Background in Computer Engineering &amp; IT with GIS. Studying Rocket Complexes &amp;</text>
+<text x="50" y="277" class="s" style="font-size:15px">Cosmonautics in Russia — nanosatellites &amp; small spacecraft.</text>
+<rect x="50" y="292" width="130" height="28" rx="14" fill="#fff" fill-opacity=".14" stroke="#7FB2E5"/>
+<text x="115.0" y="311" text-anchor="middle" style="fill:#fff;font-size:13px">Field-tested UAS</text>
+<rect x="190" y="292" width="90" height="28" rx="14" fill="#fff" fill-opacity=".14" stroke="#7FB2E5"/>
+<text x="235.0" y="311" text-anchor="middle" style="fill:#fff;font-size:13px">RF / SDR</text>
+<rect x="290" y="292" width="140" height="28" rx="14" fill="#fff" fill-opacity=".14" stroke="#7FB2E5"/>
+<text x="360.0" y="311" text-anchor="middle" style="fill:#fff;font-size:13px">GNSS / RTK / PPK</text>
+<rect x="440" y="292" width="145" height="28" rx="14" fill="#fff" fill-opacity=".14" stroke="#7FB2E5"/>
+<text x="512.5" y="311" text-anchor="middle" style="fill:#fff;font-size:13px">Embedded Systems</text>
+<rect x="595" y="292" width="120" height="28" rx="14" fill="#fff" fill-opacity=".14" stroke="#7FB2E5"/>
+<text x="655.0" y="311" text-anchor="middle" style="fill:#fff;font-size:13px">Space Systems</text>
+<rect x="24" y="350" width="952" height="120" rx="18" fill="#fff"/>
+<path d="M262 374v72M500 374v72M738 374v72" stroke="#D5DFE8" stroke-width="1.5"/>
+<text x="143" y="398" class="h" text-anchor="middle" style="font-size:28px">1000+</text>
+<text x="143" y="428" text-anchor="middle">hours autonomous UAS</text>
+<text x="143" y="447" text-anchor="middle">field missions</text>
+<text x="381" y="398" class="h" text-anchor="middle" style="font-size:28px">3</text>
+<text x="381" y="428" text-anchor="middle">countries: TZ, ZM, FI</text>
+<text x="381" y="447" text-anchor="middle">training</text>
+<text x="619" y="398" class="h" text-anchor="middle" style="font-size:22px">CubeOrange</text>
+<text x="619" y="428" text-anchor="middle">Pixhawk &amp; CUAV P8</text>
+<text x="619" y="447" text-anchor="middle">integration</text>
+<text x="857" y="398" class="h" text-anchor="middle" style="font-size:22px">AeroBot 2027</text>
+<text x="857" y="428" text-anchor="middle">UAV competition</text>
+<text x="857" y="447" text-anchor="middle">participant</text>
+<rect x="24" y="486" width="952" height="480" rx="18" fill="#fff"/>
+<text x="50" y="531" class="h" style="font-size:22px">What I’ve done</text>
+<path d="M58 568V892" stroke="#C9D8E6" stroke-width="2"/>
+<circle cx="58" cy="568" r="7" fill="#FF7A33" stroke="#fff" stroke-width="3"/>
+<text x="80" y="573" class="o" style="font-size:13px">TUKUTECH · TZ &amp; ZM</text>
+<text x="264" y="573" class="b" style="font-size:17px">UAS Integration &amp; Field Operations Engineer</text>
+<text x="264" y="594" >Assembled &amp; integrated fixed-wing survey UAS, avionics, telemetry, Raspberry Pi loggers with</text>
+<text x="264" y="612" >fluxgate magnetometer.</text>
+<text x="264" y="630" >Parameter tuning, mission planning, autonomous test missions in Bagamoyo; geophysical</text>
+<text x="264" y="648" >surveys in Tanzania &amp; Zambia (Zanifi).</text>
+<circle cx="58" cy="674" r="7" fill="#1B4C7E" stroke="#fff" stroke-width="3"/>
+<text x="80" y="679" class="o" style="font-size:13px">FINLAND</text>
+<text x="264" y="679" class="b" style="font-size:17px">UAS/Autonomous Mission Planning Training</text>
+<text x="264" y="700" >Trained on UAS/autonomous system mission planning and pre-processing software for</text>
+<text x="264" y="718" >large-scale aerial survey pipelines.</text>
+<circle cx="58" cy="744" r="7" fill="#1B4C7E" stroke="#fff" stroke-width="3"/>
+<text x="80" y="749" class="o" style="font-size:13px">FIELD LAB</text>
+<text x="264" y="749" class="b" style="font-size:17px">Maintenance, Battery &amp; Power</text>
+<text x="264" y="770" >Maintained UAS systems, battery management/monitoring, diagnosed power/avionics issues</text>
+<text x="264" y="788" >in field conditions.</text>
+<circle cx="58" cy="814" r="7" fill="#1B4C7E" stroke="#fff" stroke-width="3"/>
+<text x="80" y="819" class="o" style="font-size:13px">GNSS / RF</text>
+<text x="264" y="819" class="b" style="font-size:17px">Raspberry Pi + ZED-F9P + RTL-SDR Platform</text>
+<text x="264" y="840" >NMEA parsing, fix validation, HDOP/satellite monitoring, timestamped CSV logging,</text>
+<text x="264" y="858" >RF spectrum scanning.</text>
+<circle cx="58" cy="884" r="7" fill="#1B4C7E" stroke="#fff" stroke-width="3"/>
+<text x="80" y="889" class="o" style="font-size:13px">EMBEDDED / IMU</text>
+<text x="264" y="889" class="b" style="font-size:17px">Raw I2C Drivers &amp; Sensor Fusion</text>
+<text x="264" y="910" >MPU6050 &amp; HW-579 (ITG3200, ADXL345, HMC5883L); complementary filters, DMP, EKF,</text>
+<text x="264" y="928" >Jacobians, cascaded PID loops.</text>
+<rect x="24" y="982" width="952" height="160" rx="18" fill="#fff"/>
+<text x="50" y="1027" class="h" style="font-size:22px">What I’m doing now</text>
+<circle cx="55" cy="1058" r="4" fill="#FF7A33"/>
+<text x="72" y="1063" >Studying <tspan class="b">Rocket Complexes &amp; Cosmonautics → nanosatellites &amp; small spacecraft</tspan> in Russia.</text>
+<circle cx="55" cy="1088" r="4" fill="#FF7A33"/>
+<text x="72" y="1093" >Building embedded/RF/GNSS prototypes; studying GNC, sensor fusion, and ground-segment architecture.</text>
+<circle cx="55" cy="1118" r="4" fill="#FF7A33"/>
+<text x="72" y="1123" >Preparing for autonomous UAS payloads, GNSS/RTK services, and <tspan class="b">nanosatellite space/ground systems for Africa</tspan>.</text>
+<rect x="24" y="1158" width="952" height="130" rx="18" fill="#fff"/>
+<text x="50" y="1196" class="h" style="font-size:19px">Focus areas</text>
+<rect x="50" y="1212" width="110" height="30" rx="15" fill="#D7E6F4"/>
+<text x="105.0" y="1232" class="b" text-anchor="middle">RF / SDR</text>
+<rect x="170" y="1212" width="160" height="30" rx="15" fill="#D7E6F4"/>
+<text x="250.0" y="1232" class="b" text-anchor="middle">Embedded systems</text>
+<rect x="340" y="1212" width="160" height="30" rx="15" fill="#D7E6F4"/>
+<text x="420.0" y="1232" class="b" text-anchor="middle">GNSS / RTK / PPK</text>
+<rect x="510" y="1212" width="190" height="30" rx="15" fill="#D7E6F4"/>
+<text x="605.0" y="1232" class="b" text-anchor="middle">GNC / state estimation</text>
+<rect x="50" y="1248" width="180" height="30" rx="15" fill="#D7E6F4"/>
+<text x="140.0" y="1268" class="b" text-anchor="middle">UAS field operations</text>
+<rect x="240" y="1248" width="240" height="30" rx="15" fill="#D7E6F4"/>
+<text x="360.0" y="1268" class="b" text-anchor="middle">Nanosatellite ground segments</text>
+<rect x="490" y="1248" width="70" height="30" rx="15" fill="#D7E6F4"/>
+<text x="525.0" y="1268" class="b" text-anchor="middle">GIS</text>
+<rect x="24" y="1304" width="952" height="72" rx="18" fill="#0E2439"/>
+<a href="https://kibi-sigz.github.io"><text x="50" y="1346" style="fill:#fff">Portfolio: https://kibi-sigz.github.io</text></a>
+<a href="https://github.com/kibi-sigz"><text x="360" y="1346" style="fill:#fff">GitHub: https://github.com/kibi-sigz</text></a>
+<a href="mailto:ndomelebuhilya10@gmail.com"><text x="668" y="1346" style="fill:#fff">Email: ndomelebuhilya10@gmail.com</text></a>
 </svg>
