@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1280" viewBox="0 0 1000 1280" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1280" viewBox="0 0 1000 1280" fill="none">
   <defs>
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap');
       .sans { font-family: 'Inter Tight', system-ui, -apple-system, sans-serif; }
       .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
-      .bg { fill: #0B0E14; }
       .card { fill: #121722; stroke: #232B3A; stroke-width: 1.5; }
       .card2 { fill: #161C29; stroke: #232B3A; stroke-width: 1.5; }
       .ink { fill: #E8ECF2; }
@@ -24,14 +23,13 @@
     </clipPath>
   </defs>
 
-  <!-- Background -->
-  <rect width="1000" height="1280" class="bg"/>
+  <!-- Outer background removed: transparent canvas -->
 
   <!-- HERO CARD -->
   <rect x="24" y="24" width="952" height="250" rx="16" class="card"/>
 
-  <!-- Avatar -->
-  <image href="https://github.com/kibi-sigz.png?size=240" x="36" y="36" width="128" height="128" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
+  <!-- Avatar (local file in assets/) -->
+  <image href="avatar.png" xlink:href="avatar.png" x="36" y="36" width="128" height="128" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
   <circle cx="100" cy="100" r="64" fill="none" stroke="#232B3A" stroke-width="2"/>
 
   <!-- Name & Title -->
