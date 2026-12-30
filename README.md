@@ -1,7 +1,1 @@
-<div align="center">
-
-![Ndomele Buhilya — Portfolio](assets/profile.svg)
-
-[🌐 Portfolio Website](https://kibi-sigz.github.io) · [📧 Email](mailto:ndomelebuhilya10@gmail.com) · [💻 GitHub](https://github.com/kibi-sigz) · [💬 WhatsApp](https://wa.me/255763763903)
-
-</div>
+<p align="center"><picture><img src="profile-card.svg" alt="Ndomele Buhilya profile" width="100%" align="top"></picture><br><a href="https://kibi-sigz.github.io"><img src="link-portfolio.svg" alt="Portfolio" width="33.3%" align="top"></a><a href="https://github.com/kibi-sigz"><img src="link-github.svg" alt="GitHub" width="33.3%" align="top"></a><a href="mailto:ndomelebuhilya10@gmail.com"><img src="link-email.svg" alt="Email" width="33.4%" align="top"></a></p>
