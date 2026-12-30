@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1400" viewBox="0 0 1000 1400">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1296" viewBox="0 0 1000 1296">
 <defs>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap');
@@ -16,7 +16,7 @@
 </defs>
 
 
-<rect width="1000" height="1400" rx="24" fill="#EAF0F5"/>
+<path d="M0 1296V24Q0 0 24 0H976Q1000 0 1000 24V1296Z" fill="#EAF0F5"/>
 <rect x="24" y="24" width="952" height="310" rx="20" fill="url(#sky)"/>
 <path d="M805 56H930a12 12 0 0 1 0 24H815a12 12 0 0 0 0 24H930a12 12 0 0 1 0 24H815a12 12 0 0 0 0 24H915" fill="none" stroke="#7FB2E5" stroke-width="2" stroke-dasharray="7 6"/><circle cx="805" cy="56" r="6" fill="#7FB2E5"/><path d="M935 152l-22-10 5 10-5 10z" fill="#FF7A33"/>
 <circle cx="112" cy="112" r="66" fill="#FF7A33"/>
@@ -108,8 +108,4 @@
 <text x="360.0" y="1268" class="b" text-anchor="middle">Nanosatellite ground segments</text>
 <rect x="490" y="1248" width="70" height="30" rx="15" fill="#D7E6F4"/>
 <text x="525.0" y="1268" class="b" text-anchor="middle">GIS</text>
-<rect x="24" y="1304" width="952" height="72" rx="18" fill="#0E2439"/>
-<a href="https://kibi-sigz.github.io"><text x="50" y="1346" style="fill:#fff">Portfolio: https://kibi-sigz.github.io</text></a>
-<a href="https://github.com/kibi-sigz"><text x="360" y="1346" style="fill:#fff">GitHub: https://github.com/kibi-sigz</text></a>
-<a href="mailto:ndomelebuhilya10@gmail.com"><text x="668" y="1346" style="fill:#fff">Email: ndomelebuhilya10@gmail.com</text></a>
 </svg>
